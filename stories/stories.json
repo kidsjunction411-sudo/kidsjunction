@@ -1,5 +1,28 @@
 [
  {
+  "slug": "bheega_pilla",
+  "order": 8,
+  "minutes": 4,
+  "title": {
+   "hi": "भीगा पिल्ला",
+   "en": "The Wet Puppy"
+  },
+  "teaser": {
+   "hi": "बारिश में घर भागते मीरा और छोटू को एक काँपता पिल्ला दिखा। रुकें या चलते जाएँ?",
+   "en": "Running home in the rain, Meera and Chhotu spot a shivering puppy. Should they stop, or keep going?"
+  },
+  "topics": [
+   "environment",
+   "kindness"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {},
+  "published_at": "2026-11-29T02:37:23+00:00"
+ },
+ {
   "slug": "do_tiffin",
   "order": 1,
   "minutes": 4,
