@@ -1,5 +1,30 @@
 [
  {
+  "slug": "maa_ki_baat",
+  "order": 9,
+  "minutes": 3,
+  "title": {
+   "hi": "माँ की बात",
+   "en": "Listening to Maa"
+  },
+  "teaser": {
+   "hi": "गोलू को लगा बारिश नहीं आएगी। माँ ने कहा था छतरी ले जाओ। फिर पार्क में टप-टप शुरू हुई।",
+   "en": "Golu was sure it wouldn't rain. Maa had said to take an umbrella. Then, at the park, the first drops fell."
+  },
+  "topics": [
+   "parents",
+   "family"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=TzczBdYo7ng"
+  },
+  "published_at": "2026-12-03T08:58:52+00:00"
+ },
+ {
   "slug": "gullak",
   "order": 11,
   "minutes": 3,
