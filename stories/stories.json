@@ -1,5 +1,30 @@
 [
  {
+  "slug": "papa_ke_liye",
+  "order": 10,
+  "minutes": 3,
+  "title": {
+   "hi": "पापा के लिए",
+   "en": "For Papa"
+  },
+  "teaser": {
+   "hi": "गोलू को शिकायत थी कि पापा उसके साथ खेलते ही नहीं। अनु ने उसे एक बात बताई, और फिर दोनों ने मिलकर पापा के लिए कुछ खास किया।",
+   "en": "Golu complained that Papa never played with him. Anu told him something, and then the two of them did something special for Papa."
+  },
+  "topics": [
+   "parents",
+   "family"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "en": "https://www.youtube.com/watch?v=BhZhARKKGWk"
+  },
+  "published_at": "2026-12-03T09:09:00+00:00"
+ },
+ {
   "slug": "maa_ki_baat",
   "order": 9,
   "minutes": 3,
