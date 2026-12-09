@@ -1,5 +1,30 @@
 [
  {
+  "slug": "chidiya_ka_katora",
+  "order": 7,
+  "minutes": 4,
+  "title": {
+   "hi": "चिड़िया का कटोरा",
+   "en": "The Sparrow's Bowl"
+  },
+  "teaser": {
+   "hi": "गर्मी की दोपहर में एक चिड़िया को बहुत प्यास लगी थी। गोलू ने मदद का वादा किया, पर क्या वह उसे रोज़ निभा पाएगा?",
+   "en": "On a scorching afternoon a sparrow was terribly thirsty. Golu promised to help her. But could he keep that promise every single day?"
+  },
+  "topics": [
+   "environment",
+   "kindness"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=tSiMR2-vcSQ"
+  },
+  "published_at": "2026-12-09T01:10:52+00:00"
+ },
+ {
   "slug": "toota_gamla",
   "order": 12,
   "minutes": 3,
