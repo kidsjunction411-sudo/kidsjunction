@@ -1,5 +1,30 @@
 [
  {
+  "slug": "khoya_memna",
+  "order": 15,
+  "minutes": 3,
+  "title": {
+   "hi": "खोया मेमना",
+   "en": "The Lost Lamb"
+  },
+  "teaser": {
+   "hi": "शाम ढल रही थी, जब छोटू और मीरा को नदी किनारे एक नन्हा मेमना अकेला काँपता मिला। अँधेरा होने से पहले क्या वे उसका घर ढूँढ पाएँगे?",
+   "en": "As the sun was setting, Chhotu and Meera found a little lamb alone and trembling by the river. Could they find its home before dark?"
+  },
+  "topics": [
+   "kindness",
+   "environment"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=FvU2qzsCQ2c"
+  },
+  "published_at": "2026-12-09T01:21:03+00:00"
+ },
+ {
   "slug": "hamara_park",
   "order": 16,
   "minutes": 3,
