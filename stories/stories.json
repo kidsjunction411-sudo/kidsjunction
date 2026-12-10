@@ -1,5 +1,29 @@
 [
  {
+  "slug": "sorry_bolo",
+  "order": 17,
+  "minutes": 3,
+  "title": {
+   "hi": "सॉरी बोलना",
+   "en": "Saying Sorry"
+  },
+  "teaser": {
+   "hi": "जीतने की जल्दी में रोहन ने कबीर को धक्का दे दिया, और फिर ऐसे खेलता रहा जैसे कुछ हुआ ही न हो। पर उस दिन खेल में मज़ा क्यों नहीं आ रहा था?",
+   "en": "Rushing to win, Rohan pushed past Kabir and kept playing as if nothing had happened. So why wasn't the game any fun that day?"
+  },
+  "topics": [
+   "friends",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=GCuyQxX7ZQs"
+  },
+  "published_at": "2026-12-10T12:57:35+00:00"
+ },
+ {
   "slug": "rang_baanto",
   "order": 22,
   "minutes": 3,
