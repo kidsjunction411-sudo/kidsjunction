@@ -1,5 +1,29 @@
 [
  {
+  "slug": "dadi_ka_chashma",
+  "order": 18,
+  "minutes": 3,
+  "title": {
+   "hi": "दादी का चश्मा",
+   "en": "Dadi's Glasses"
+  },
+  "teaser": {
+   "hi": "दादी का चश्मा खो गया था, पर मीरा और छोटू खेल में इतने मगन थे कि बोले, \"बाद में, दादी!\" फिर उन्होंने कुछ ऐसा देखा कि खेल वहीं रुक गया।",
+   "en": "Dadi had lost her glasses, but Meera and Chhotu were too busy playing. \"Later, Dadi!\" they called. Then they saw something that stopped their game."
+  },
+  "topics": [
+   "family",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=8w8QVsO4f7k"
+  },
+  "published_at": "2026-12-10T12:11:08+00:00"
+ },
+ {
   "slug": "paani_ki_boond",
   "order": 13,
   "minutes": 3,
