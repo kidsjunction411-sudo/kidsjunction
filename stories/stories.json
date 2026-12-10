@@ -1,5 +1,29 @@
 [
  {
+  "slug": "nanha_paudha",
+  "order": 24,
+  "minutes": 3,
+  "title": {
+   "hi": "नन्हा पौधा",
+   "en": "The Little Plant"
+  },
+  "teaser": {
+   "hi": "छोटू ने अपने नन्हे पौधे को पानी दिया और सोचा कि सुबह तक वो पेड़ बन जाएगा। पर अगली सुबह आँगन में उसे क्या मिला?",
+   "en": "Chhotu watered his little plant and was sure it would be a tree by morning. So what did he find in the courtyard the next day?"
+  },
+  "topics": [
+   "environment",
+   "family"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=eI2rPl9aiTs"
+  },
+  "published_at": "2026-12-10T12:51:12+00:00"
+ },
+ {
   "slug": "nakalchi_golu",
   "order": 25,
   "minutes": 3,
