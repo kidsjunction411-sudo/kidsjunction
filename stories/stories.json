@@ -1,5 +1,29 @@
 [
  {
+  "slug": "rang_baanto",
+  "order": 22,
+  "minutes": 3,
+  "title": {
+   "hi": "रंग बाँटो",
+   "en": "Sharing the Paints"
+  },
+  "teaser": {
+   "hi": "चित्रकारी के दिन कबीर ने रंग का डिब्बा झपट लिया और किसी को छूने तक नहीं दिया। पर बड़े-से कागज़ पर उसका चित्र इतना अकेला क्यों लग रहा था?",
+   "en": "On painting day Kabir grabbed the paint pot and wouldn't let anyone touch it. So why did his picture look so lonely on that big sheet of paper?"
+  },
+  "topics": [
+   "friends",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=xs5_mFP8cyY"
+  },
+  "published_at": "2026-12-10T12:54:15+00:00"
+ },
+ {
   "slug": "nanha_paudha",
   "order": 24,
   "minutes": 3,
