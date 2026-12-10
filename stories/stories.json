@@ -1,5 +1,29 @@
 [
  {
+  "slug": "nakalchi_golu",
+  "order": 25,
+  "minutes": 3,
+  "title": {
+   "hi": "नकलची गोलू",
+   "en": "Copycat Golu"
+  },
+  "teaser": {
+   "hi": "अनु जो भी करती, छोटा गोलू भी बिल्कुल वही करता: वैसे ही खड़ा होता, वैसे ही झूमता, यहाँ तक कि वही बातें भी बोलता! एक दिन अनु ने चिढ़कर उसे भगा दिया। पर गोलू उसकी नकल करता क्यों था?",
+   "en": "Whatever Anu did, little Golu did it too: he stood like her, swayed like her, he even said the very same words! One day Anu got cross and sent him away. But why did Golu copy her at all?"
+  },
+  "topics": [
+   "siblings",
+   "family"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=KGDtCeCzNpg"
+  },
+  "published_at": "2026-12-10T12:48:21+00:00"
+ },
+ {
   "slug": "maa_ki_madad",
   "order": 20,
   "minutes": 3,
