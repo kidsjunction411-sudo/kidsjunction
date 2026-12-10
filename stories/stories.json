@@ -1,5 +1,30 @@
 [
  {
+  "slug": "thali_ka_khana",
+  "order": 19,
+  "minutes": 3,
+  "title": {
+   "hi": "थाली का खाना",
+   "en": "Food on the Plate"
+  },
+  "teaser": {
+   "hi": "गोलू ने थाली भरकर खाना लिया, आधा खाया और खेलने भाग गया। फिर रामू काका के खेत में उसने जाना कि एक रोटी बनने में कितने महीने लगते हैं।",
+   "en": "Golu piled his thali high, ate half and ran off to play. Then, in Ramu Kaka's field, he found out how many months it takes to make just one roti."
+  },
+  "topics": [
+   "family",
+   "environment"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=h7tQ3zrZ49k"
+  },
+  "published_at": "2026-12-10T13:00:39+00:00"
+ },
+ {
   "slug": "sorry_bolo",
   "order": 17,
   "minutes": 3,
