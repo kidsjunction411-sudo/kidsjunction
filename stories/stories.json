@@ -1,5 +1,30 @@
 [
  {
+  "slug": "haar_mat_maano",
+  "order": 21,
+  "minutes": 3,
+  "title": {
+   "hi": "हार मत मानो",
+   "en": "Don't Give Up"
+  },
+  "teaser": {
+   "hi": "छोटू की नई पतंग बार-बार धप्प से गिरती रही, और वो उसे फेंकने ही वाला था। फिर मीरा ने एक राज़ बताया, और दादी ने हवा का एक भेद।",
+   "en": "Chhotu's new kite kept crashing, and he was just about to throw it away. Then Meera told him a secret, and Dadi told him one about the wind."
+  },
+  "topics": [
+   "friends",
+   "family"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=MxqUyrJL_rg"
+  },
+  "published_at": "2026-12-10T12:19:37+00:00"
+ },
+ {
   "slug": "dadi_ka_chashma",
   "order": 18,
   "minutes": 3,
