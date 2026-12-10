@@ -1,5 +1,28 @@
 [
  {
+  "slug": "kaka_ki_balti",
+  "order": 26,
+  "minutes": 3,
+  "title": {
+   "hi": "काका की बाल्टी",
+   "en": "Kaka's Bucket"
+  },
+  "teaser": {
+   "hi": "मीरा और छोटू खेलने की जल्दी में थे, तभी उन्होंने हैंड पंप पर रामू काका को थककर रुकते देखा। खेल शुरू होने वाला था। अब वे क्या करते?",
+   "en": "Meera and Chhotu were in a hurry to play when they saw Ramu Kaka stop, tired, at the hand pump. The game was about to start. So what would they do?"
+  },
+  "topics": [
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=MpLghaukXFk"
+  },
+  "published_at": "2026-12-10T12:29:12+00:00"
+ },
+ {
   "slug": "haar_mat_maano",
   "order": 21,
   "minutes": 3,
