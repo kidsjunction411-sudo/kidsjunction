@@ -1,5 +1,30 @@
 [
  {
+  "slug": "maa_ki_madad",
+  "order": 20,
+  "minutes": 3,
+  "title": {
+   "hi": "माँ की मदद",
+   "en": "Helping Maa"
+  },
+  "teaser": {
+   "hi": "माँ को बुखार था और घर बिखरा पड़ा था। अनु और गोलू इसी पर लड़ रहे थे कि बारी किसकी है, तभी उन्होंने कुछ ऐसा देखा कि झगड़ा वहीं रुक गया।",
+   "en": "Maa had a fever and the flat was a mess. Anu and Golu were busy arguing about whose turn it was, until they saw something that stopped the quarrel at once."
+  },
+  "topics": [
+   "parents",
+   "siblings"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=j3W8KUPYk90"
+  },
+  "published_at": "2026-12-10T12:42:22+00:00"
+ },
+ {
   "slug": "laddoo_kisne_khaye",
   "order": 23,
   "minutes": 2,
