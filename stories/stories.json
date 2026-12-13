@@ -1,5 +1,29 @@
 [
  {
+  "slug": "golu_ka_pehla_din",
+  "order": 30,
+  "minutes": 3,
+  "title": {
+   "hi": "गोलू का पहला दिन",
+   "en": "Golu's First Day"
+  },
+  "teaser": {
+   "hi": "स्कूल के पहले दिन गोलू का दिल धक-धक कर रहा था। अगर कोई उससे बात ही न करे तो? तब अनु दीदी ने उसे एक जादू की बात बताई...",
+   "en": "On his first day at school, Golu's heart went thump, thump. What if nobody talked to him? Then Anu Didi told him a magic trick..."
+  },
+  "topics": [
+   "friends",
+   "siblings"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=EtBAhh5mfE8"
+  },
+  "published_at": "2026-12-13T02:00:03+00:00"
+ },
+ {
   "slug": "batti_bujhao",
   "order": 29,
   "minutes": 3,
