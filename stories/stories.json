@@ -1,5 +1,29 @@
 [
  {
+  "slug": "poochkar_lo",
+  "order": 31,
+  "minutes": 3,
+  "title": {
+   "hi": "पूछकर लो",
+   "en": "Ask First"
+  },
+  "teaser": {
+   "hi": "मीरा का रंग का डिब्बा चारपाई से गायब हो गया! वह पूरे आँगन में ढूँढती रही, और उधर छोटू के हाथों पर लाल रंग लगा था...",
+   "en": "Meera's paint pot had vanished from the charpai! She searched the whole courtyard, and meanwhile Chhotu had red paint on his hands..."
+  },
+  "topics": [
+   "honesty",
+   "friends"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=mHI58hV-Gqs"
+  },
+  "published_at": "2026-12-13T02:01:25+00:00"
+ },
+ {
   "slug": "golu_ka_pehla_din",
   "order": 30,
   "minutes": 3,
