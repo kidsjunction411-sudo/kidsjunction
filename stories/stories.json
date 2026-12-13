@@ -1,5 +1,30 @@
 [
  {
+  "slug": "das_tak_gino",
+  "order": 28,
+  "minutes": 3,
+  "title": {
+   "hi": "दस तक गिनो",
+   "en": "Count to Ten"
+  },
+  "teaser": {
+   "hi": "कैच-कैच के खेल में हारकर कबीर को इतना गुस्सा आया कि उसने रोहन की गेंद दीवार के पार फेंक दी। फिर मीरा ने उसे एक छोटी-सी तरकीब सिखाई: दस तक गिनो...",
+   "en": "Kabir was so cross about losing a game of catch that he threw Rohan's ball right over the wall. Then Meera taught him a little trick: count to ten..."
+  },
+  "topics": [
+   "friends",
+   "kindness"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=9RNHAmuNszo"
+  },
+  "published_at": "2026-12-13T01:54:49+00:00"
+ },
+ {
   "slug": "har_cheez_ki_jagah",
   "order": 27,
   "minutes": 3,
