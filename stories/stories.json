@@ -1,5 +1,30 @@
 [
  {
+  "slug": "batti_bujhao",
+  "order": 29,
+  "minutes": 3,
+  "title": {
+   "hi": "बत्ती बुझाओ",
+   "en": "Switch It Off"
+  },
+  "teaser": {
+   "hi": "खाली कमरे में पंखा घूम रहा था, बत्तियाँ जल रही थीं और टीवी चालू था, पर कमरे में कोई नहीं था! फिर पापा ने बताया कि बिजली कहाँ से आती है, और गोलू बन गया घर का बिजली-पहरेदार...",
+   "en": "The fan was spinning, the lights were on and the TV was playing, but there was nobody in the room! Then Papa explained where electricity comes from, and Golu became the family's electricity guard..."
+  },
+  "topics": [
+   "environment",
+   "family"
+  ],
+  "ages": [
+   "4-8",
+   "8-12"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=i0393-sH74E"
+  },
+  "published_at": "2026-12-13T01:58:05+00:00"
+ },
+ {
   "slug": "das_tak_gino",
   "order": 28,
   "minutes": 3,
