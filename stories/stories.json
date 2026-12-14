@@ -1,5 +1,29 @@
 [
  {
+  "slug": "pehle_suno",
+  "order": 33,
+  "minutes": 3,
+  "title": {
+   "hi": "पहले सुनो",
+   "en": "Listen First"
+  },
+  "teaser": {
+   "hi": "अनु के पास एक ख़ास ख़बर थी, पर गोलू उसे एक शब्द भी पूरा नहीं करने दे रहा था। तब पापा एक लाल गेंद लेकर आए...",
+   "en": "Anu had special news, but Golu wouldn't let her finish a single sentence. Then Papa brought out a little red ball..."
+  },
+  "topics": [
+   "siblings",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=9eygPCWW5io"
+  },
+  "published_at": "2026-12-14T10:35:23+00:00"
+ },
+ {
   "slug": "bazaar_ka_niyam",
   "order": 32,
   "minutes": 3,
