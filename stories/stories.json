@@ -1,5 +1,29 @@
 [
  {
+  "slug": "bazaar_ka_niyam",
+  "order": 32,
+  "minutes": 3,
+  "title": {
+   "hi": "बाज़ार का नियम",
+   "en": "The Market Rule"
+  },
+  "teaser": {
+   "hi": "बाज़ार की भीड़ में गोलू ने एक पल के लिए माँ का हाथ छोड़ा, और जब वह मुड़ा, तो माँ वहाँ नहीं थीं। अब गोलू क्या करेगा?",
+   "en": "In the busy market Golu let go of Maa's hand for just a moment, and when he turned round, Maa was gone. What would Golu do now?"
+  },
+  "topics": [
+   "family",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=pKl3gI30EwQ"
+  },
+  "published_at": "2026-12-14T10:33:38+00:00"
+ },
+ {
   "slug": "poochkar_lo",
   "order": 31,
   "minutes": 3,
