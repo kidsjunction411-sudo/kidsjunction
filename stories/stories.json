@@ -1,5 +1,29 @@
 [
  {
+  "slug": "andhere_se_dar_nahin",
+  "order": 34,
+  "minutes": 3,
+  "title": {
+   "hi": "अँधेरे से डर नहीं",
+   "en": "Not Afraid of the Dark"
+  },
+  "teaser": {
+   "hi": "खट! बत्ती चली गई, और टॉर्च रखी थी बगल वाले अँधेरे कमरे में। छोटू के पैर जैसे ज़मीन से चिपक गए...",
+   "en": "Click! The lights went out, and the torch was in the dark room next door. Chhotu's feet felt stuck to the floor..."
+  },
+  "topics": [
+   "family",
+   "friends"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=J9eoI5UibMA"
+  },
+  "published_at": "2026-12-18T10:20:11+00:00"
+ },
+ {
   "slug": "pehle_suno",
   "order": 33,
   "minutes": 3,
