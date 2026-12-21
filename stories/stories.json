@@ -1,5 +1,29 @@
 [
  {
+  "slug": "chhota_khiladi",
+  "order": 36,
+  "minutes": 2,
+  "title": {
+   "hi": "छोटा खिलाड़ी",
+   "en": "The Little Player"
+  },
+  "teaser": {
+   "hi": "बड़े बच्चे बड़े पेड़ तक दौड़ लगा रहे थे, और छोटू भी दौड़ना चाहता था। पर रोहन ने कहा, \"तुम बहुत छोटे हो।\" क्या इस खेल में छोटू के लिए कोई जगह थी?",
+   "en": "The big kids were racing to the big tree, and Chhotu wanted to race too. But Rohan said, \"You're too small.\" Was there any place for Chhotu in this game?"
+  },
+  "topics": [
+   "friends",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=Tu-TVuKlE0w"
+  },
+  "published_at": "2026-12-21T14:02:13+00:00"
+ },
+ {
   "slug": "andhere_se_dar_nahin",
   "order": 34,
   "minutes": 3,
