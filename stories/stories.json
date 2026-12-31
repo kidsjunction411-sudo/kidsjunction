@@ -1,5 +1,27 @@
 [
  {
+  "slug": "haath_dho_lo",
+  "order": 40,
+  "minutes": 2,
+  "title": {
+   "hi": "हाथ धो लो",
+   "en": "Wash Your Hands"
+  },
+  "teaser": {
+   "hi": "गोलू धूल में खेलकर आया और सीधे दादी के लड्डुओं की ओर लपका। दादी ने कहा, \"रुको गोलू! पहले अपने हाथ तो देखो।\"",
+   "en": "Golu came in from the dust and reached straight for Dadi's laddoos. \"Wait, Golu!\" said Dadi. \"Look at your hands first.\""
+  },
+  "topics": [
+   "family",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {},
+  "published_at": "2026-12-31T06:04:58+00:00"
+ },
+ {
   "slug": "waada",
   "order": 39,
   "minutes": 2,
