@@ -1,5 +1,29 @@
 [
  {
+  "slug": "waada",
+  "order": 39,
+  "minutes": 2,
+  "title": {
+   "hi": "वादा",
+   "en": "The Promise"
+  },
+  "teaser": {
+   "hi": "गोलू ने छोटू से शाम को गेंद खेलने का वादा किया। पर शाम को कबीर एक नई पतंग ले आया...",
+   "en": "Golu promised to play ball with Chhotu in the evening. Then Kabir turned up with a brand new kite..."
+  },
+  "topics": [
+   "friends",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=Lx1AgavIJiI"
+  },
+  "published_at": "2026-12-31T04:56:34+00:00"
+ },
+ {
   "slug": "sadak_paar",
   "order": 38,
   "minutes": 2,
