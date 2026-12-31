@@ -1,5 +1,29 @@
 [
  {
+  "slug": "shabaash",
+  "order": 37,
+  "minutes": 2,
+  "title": {
+   "hi": "शाबाश, मीरा!",
+   "en": "Well Done, Meera!"
+  },
+  "teaser": {
+   "hi": "मीरा की तस्वीर पर सुनहरा सितारा लगा! वह ख़ुशी से अनु को दिखाने दौड़ी, पर अनु ने मुँह फेर लिया...",
+   "en": "Meera's picture won the gold star! She ran to show Anu, but Anu didn't smile at all..."
+  },
+  "topics": [
+   "friends",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=HQFBrCctFmM"
+  },
+  "published_at": "2026-12-31T00:03:27+00:00"
+ },
+ {
   "slug": "apni_baari",
   "order": 35,
   "minutes": 2,
