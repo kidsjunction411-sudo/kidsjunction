@@ -1,5 +1,29 @@
 [
  {
+  "slug": "aakhri_laddoo",
+  "order": 41,
+  "minutes": 2,
+  "title": {
+   "hi": "आख़िरी लड्डू",
+   "en": "The Last Laddoo"
+  },
+  "teaser": {
+   "hi": "एक ही लड्डू बचा है, और अनु और गोलू दोनों उस पर पहरा दे रहे हैं। पहले पलक कौन झपकाएगा?",
+   "en": "There's only one laddoo left, and Anu and Golu are both guarding it. Who will blink first?"
+  },
+  "topics": [
+   "siblings",
+   "kindness"
+  ],
+  "ages": [
+   "4-8"
+  ],
+  "watch": {
+   "hi": "https://www.youtube.com/watch?v=OQ_eN6rMKQM"
+  },
+  "published_at": "2026-12-31T07:12:50+00:00"
+ },
+ {
   "slug": "haath_dho_lo",
   "order": 40,
   "minutes": 2,
